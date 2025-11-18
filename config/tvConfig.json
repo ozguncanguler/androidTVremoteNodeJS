@@ -1,0 +1,7 @@
+{
+  "tv1": {
+    "ip": "192.168.70.180",
+    "certPath": "./certs/tv1.pem",
+    "pairingCode": "1234"
+  }
+}
